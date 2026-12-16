@@ -47,8 +47,8 @@ An agentic tool for a digital humanities class that recommends **what to read**,
 A collection of my projects from Introduction to Data Science:
 - **[Unsupervised ML Explorer](https://macher-unsupervised-explorer.streamlit.app)** (final project): a Streamlit app that runs k-means, hierarchical clustering, and PCA on your own CSV or a sample of BBC Good Food baking recipes, with elbow plots, silhouette scores, and a dendrogram to help pick the number of clusters
 - **[ML Classification Explorer](https://macher-ml-explorer.streamlit.app)**: a Streamlit app for training and comparing logistic regression, decision tree, random forest, and KNN models, with metrics, a confusion matrix, and an ROC curve
-- **Tidy Data Project**: cleaned and visualized 40+ years of U.S. federal R&D budgets using tidy data principles
-- **DC Homes Finder**: a Streamlit app for filtering DC home listings by price, bedrooms, bathrooms, and ward
+- **[Tidy Data Project](https://github.com/hmacher27/MACHER-Data-Science-Portfolio/tree/main/TidyData-Project)**: a Jupyter notebook that cleans and visualizes 40+ years of U.S. federal R&D budgets using tidy data principles
+- **[DC Homes Finder](https://macher-dc-homes-finder.streamlit.app)**: a Streamlit app for filtering DC home listings by price, bedrooms, bathrooms, and ward
 
 ### Goals
 
